@@ -12,5 +12,5 @@ If all the steps above does not work, please create a new issue in this repo.
 
 ## How to connect to a remote device?
 See 
-[this comment] (https://github.com/me2sy/MYScrcpy/issues/14#issuecomment-3094617940).
+[this comment](https://github.com/me2sy/MYScrcpy/issues/14#issuecomment-3094617940).
 
