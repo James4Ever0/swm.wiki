@@ -1,4 +1,4 @@
-SWM is a commandline tool for advanced `scrcpy` users.
+SWM is a command line tool for advanced `scrcpy` users.
 
 It downloads binaries before daily usage.
 
