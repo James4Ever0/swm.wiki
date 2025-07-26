@@ -12,6 +12,10 @@ If all the steps above does not work, please create a new issue in this repo.
 
 ## How to connect to a wireless/remote device?
 
+It takes a bit of `adb` and `scrcpy` knowledge to get it right before connecting to remote or wireless devices.
+
+SWM allows you to customize `adb` and `scrcpy` command line prefixes and additional environment variables, if you know what you are doing.
+
 See [this comment](https://github.com/me2sy/MYScrcpy/issues/14#issuecomment-3094617940).
 
 ## On macOS, psutil seems not functioning and showing up an error message containing "net_connections"
