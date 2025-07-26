@@ -30,4 +30,30 @@ However, the safety is not guaranteed since these files are not compiled by me, 
 
 Most binaries are coming from open source projects hosted on Github, except for Gboard, which is proprietary software developed by Google.
 
+If you are in doubt, you can prepare these files and put them into `~/.swm` in the following order: (remember to make some of the files executable, or all of them by `chmod -R 777 *`).
+
+```
+apk
+├── ADBKeyboard.apk
+└── beeshell.apk
+pc-binaries
+├── adb
+├── fzf
+├── icon.png
+├── scrcpy
+├── scrcpy.1
+└── scrcpy-server
+android-binaries
+├── aapt
+│   ├── aapt-aarch64
+│   └── aapt-armhf
+└── aapt2
+    ├── aapt2-aarch64
+    └── aapt2-armhf
+java-jar
+└── bsh.jar
+logo
+└── logo.png
+```
+
 Will disclose source URLs in the release page soon.
