@@ -14,7 +14,7 @@ If all the steps above does not work, please create a new issue in this repo.
 
 See [this comment](https://github.com/me2sy/MYScrcpy/issues/14#issuecomment-3094617940).
 
-## On macOS, `psutil` seems not functioning and showing up an error message containing "net_connections"
+## On macOS, `psutil seems not functioning and showing up an error message containing "net_connections"
 
 You would need root to list network connections of other processes on macOS using `psutil`.
 
