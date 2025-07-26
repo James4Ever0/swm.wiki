@@ -63,3 +63,9 @@ logo
 
 After you done preparing files on your own, run `touch ~/.swm/.INITIAL_BINARIES_DOWNLOADED`.
 
+## I have specified IME policy in app config, but IME is not showing up.
+
+You may have to click the text area twice to enable specified IME.
+
+If your configured IME is still not showing up, consider close the `scrcpy` window and relaunch the app.
+
