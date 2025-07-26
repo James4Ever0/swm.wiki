@@ -79,3 +79,7 @@ Scrcpy streaming quality depends on three things:
 
 For comparison, with the same Android phone setup (like OnePlus Ace 2V), a high grade cable (like ORICO 40Gbps USB-C to USB-C) connected to a recent MacBook (like MacBook Air M1, 2020) is usually better than a mid-range cable (like UGREEN USB-C to USB-A 3.0) connected to an average mini PC (like GMK N100).
 
+## I don't have high-end gears. How to improve performance of SWM?
+
+A variable FPS mechanism is planned. It requires SWM to alter streaming framerate real time, by prioritizing the only focused window and diminishing bandwith of others, which may requires recompiling `scrcpy`.
+
