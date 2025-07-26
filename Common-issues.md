@@ -69,3 +69,13 @@ You may have to click the text area twice to enable specified IME.
 
 If your configured IME is still not showing up, consider close the `scrcpy` window and relaunch the app.
 
+## The video performance seems to be poor.
+
+Scrcpy streaming quality depends on three things:
+
+- The speed of USB-C port (or micro USB) on your phone
+- The speed of cable connecting your phone to PC
+- The speed of USB port on PC
+
+For comparison, with the same Android phone setup (like OnePlus Ace 2V), a high grade cable (like ORICO 40Gbps USB-C to USB-C) connected to a recent MacBook (like MacBook Air M1, 2020) is usually better than a mid-range cable (like UGREEN USB-C to USB-A 3.0) connected to an average mini PC (like GMK N100).
+
