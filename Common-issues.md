@@ -30,4 +30,4 @@ However, the safety is not guaranteed since these files are not compiled by me, 
 
 Most binaries are coming from open source projects hosted on Github, except for Gboard, which is proprietary software developed by Google.
 
-Will disclose source urls in the release page soon.
+Will disclose source URLs in the release page soon.
