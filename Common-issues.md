@@ -22,3 +22,12 @@ This error message would be converted into warning in the future release, and wi
 
 See [this issue](https://github.com/giampaolo/psutil/issues/1219).
 
+## Are binaries downloaded by SWM safe to use?
+
+Binaries are hosted on the GitHub release page of SWM in a centralized manner to ensure consistency and convenience.
+
+However, the safety is not guaranteed since these files are not compiled by me, and have not undergone virus or malware test.
+
+Most binaries are coming from open source projects hosted on Github, except for Gboard, which is proprietary software developed by Google.
+
+Will disclose source urls in the release page soon.
