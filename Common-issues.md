@@ -81,5 +81,5 @@ For comparison, with the same Android phone setup (like OnePlus Ace 2V), a high 
 
 ## I don't have high-end gears. How to improve performance of SWM?
 
-A variable FPS mechanism is planned. It requires SWM to alter streaming framerate real time, by prioritizing the only focused window and diminishing others, which may requires recompiling `scrcpy`.
+A variable FPS mechanism is planned. It requires SWM to alter streaming frame rate real time, by prioritizing the only focused window and diminishing others, which may requires recompiling `scrcpy`.
 
