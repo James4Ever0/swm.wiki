@@ -30,6 +30,11 @@ However, the safety is not guaranteed since these files are not compiled by me, 
 
 Most binaries are coming from open source projects hosted on Github, except for Gboard, which is proprietary software developed by Google.
 
+
+Will disclose source URLs in the release page soon.
+
+## Still unsure about the safety of SWM binaries, what to do?
+
 If you are in doubt, you can prepare these files and put them into `~/.swm` in the following order: (remember to make some of the files executable, or all of them by `chmod -R 777 *`).
 
 ```
@@ -56,4 +61,5 @@ logo
 └── logo.png
 ```
 
-Will disclose source URLs in the release page soon.
+After you done preparing files on your own, run `touch ~/.swm/.INITIAL_BINARIES_DOWNLOADED`.
+
