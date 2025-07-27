@@ -89,7 +89,7 @@ You are encouraged to try multiple setups and find the best among them.
 
 A variable FPS mechanism is planned. It requires SWM to alter streaming frame rate real time, by prioritizing the only focused window and diminishing others, which may requires recompiling `scrcpy`.
 
-## SWM fails to dump badging and showing 'CANNOT LINK EXECUTABLE "./aapt": library "libandroid-fw.so" not found: needed by main executable'
+## SWM fails to dump badging and shows 'CANNOT LINK EXECUTABLE "./aapt": library "libandroid-fw.so" not found: needed by main executable'
 
 It means your Android phone lacks required files to run SWM provided `aapt`.
 
