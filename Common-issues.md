@@ -95,6 +95,16 @@ It means your Android phone lacks required files to run SWM provided `aapt`.
 
 It could be resolved by either running `aapt` on PC after pulling APK from device, or fall back to default SWM icon.
 
-In the future, you can also fix this issue by configuring “retrieve_app_icon: false” in app configuration (currently not working).
+In the future, you can also fix this issue by configuring "retrieve_app_icon: false" in app configuration (currently not working).
 
 Fixes are underway.
+
+## I cannot launch any app in a new display using scrcpy. Can SWM do that?
+
+SWM is just a thin wrapper around `adb` and `scrcpy`. It cannot do something the foundation binaries are uncapable of.
+
+It is recommended you to run `scrcpy --list-apps` to get one package id, and `scrcpy --new-display --start-app=<package-id>` to test functionality.
+
+A test could be done based on these commands, and place a success/faliure flag to the Android device marking the functionality of multi-display app orchestration.
+
+SWM may integrate this test in the near future.
