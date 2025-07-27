@@ -103,7 +103,9 @@ Fixes are underway.
 
 SWM is just a thin wrapper around `adb` and `scrcpy`. It cannot do something the foundation binaries are uncapable of.
 
-It is recommended you to run `scrcpy --list-apps` to get one package id, and `scrcpy --new-display --start-app=<package-id>` to test functionality.
+However it is possible to switch apps using SWM. You can run `swm adb shell monkey -p <package-name> 1` for manual switching (may need multiple invocations). The dedicated switching command will be implemented in the near future.
+
+It is recommended you to run `swm scrcpy --list-apps` to get one package id, and `swm scrcpy --new-display --start-app=<package-id>` to test functionality.
 
 A test could be done based on these commands, and place a success/faliure flag to the Android device marking the functionality of multi-display app orchestration.
 
