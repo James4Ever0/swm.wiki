@@ -29,7 +29,7 @@ If you need all features of SWM, you can:
 
 ## Can I run SWM in Termux?
 
-this is planned, you can check the TODO items in cli.py
+This is planned. You can check the TODO items in cli.py
 
 ## You have so many TODO items, when will they get completed?
 
