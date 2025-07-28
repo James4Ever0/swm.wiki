@@ -1,3 +1,40 @@
+## Why choose SWM
+
+SWM add additional features on top of `scrcpy` and `adb`. It is opinionated and dedicated to command line users.
+
+Usually features provided by SWM are no where to be found yet.
+
+With SWM, you can:
+
+- Display and control two apps from the same android phone simultaneously
+- Config IME preference per app, eliminating the need for complex manual IME switching
+- Utility scripts and commands simplifying your actions on Android, like the Termux shell
+
+Therefore SWM is a unique tool for advanced Android users.
+
+## What is Gboard
+
+Gboard is Google keyboard, a proprietary app developed by Google that offers Desktop-like IME experience when used with a physical 
+keyboard or `scrcpy --keyboard=uhid` mode.
+
+## I do not have root. What to do?
+
+Technically not all features in SWM require root. It is planned to examine the phone thoroughly and check all functionalities at first run, so only supported features would be executed.
+
+If you need all features of SWM, you can:
+
+- Go to Lineage OS homepage and find one capable of
+- Root your phone right now if it supports root
+- Bring your own Android simulator
+
+## Can I run SWM in Termux?
+
+this is planned, you can check the TODO items in cli.py
+
+## You have so many TODO items, when will they get completed?
+
+A TODO Kanban for SWM is underway.
+
 ## What if SWM does not run?
 
 Consider upgrade SWM by `pip install -U swm-android`.
@@ -110,3 +147,9 @@ It is recommended you to run `swm scrcpy --list-apps` to get one package id, and
 A test could be done based on these commands, and place a success/faliure flag to the Android device marking the functionality of multi-display app orchestration.
 
 SWM may integrate this test in the near future.
+
+## Some apps fail to run in new display mode sometimes.
+
+The underlying cause is largely unknown. `scrcpy --new-display` is an experimental feature built on top of Android experimental multi-display. Android is actively developing a Dex-like desktop environment. Both `scrcpy` and Android may get improvements overtime.
+ 
+It is planned to fall back to main display launch mode when this error is detected.
