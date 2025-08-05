@@ -1,4 +1,4 @@
-## Why choose SWM
+## Why choose Swm?
 
 SWM add additional features on top of `scrcpy` and `adb`. It is opinionated and dedicated to command line users.
 
@@ -12,7 +12,7 @@ With SWM, you can:
 
 Therefore SWM is a unique tool for advanced Android users.
 
-## What is Gboard
+## What is Gboard?
 
 Gboard is Google keyboard, a proprietary app developed by Google that offers Desktop-like IME experience when used with a physical 
 keyboard or `scrcpy --keyboard=uhid` mode.
