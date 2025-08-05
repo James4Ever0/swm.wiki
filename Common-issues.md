@@ -1,4 +1,4 @@
-## Why choose Swm?
+## Why choose SWM?
 
 SWM add additional features on top of `scrcpy` and `adb`. It is opinionated and dedicated to command line users.
 
